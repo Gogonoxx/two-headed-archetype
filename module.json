@@ -1,0 +1,34 @@
+{
+  "id": "two-headed-archetype",
+  "title": "Two-Headed Archetype (Homebrew)",
+  "description": "Homebrew archetype for the Talis/Orfnir campaign. A second head has grown from your body — gain unique feats from Level 14 onward.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Gogonoxx"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.347",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "two-headed-feats",
+      "label": "Two-Headed Archetype Feats",
+      "path": "packs/two-headed-feats",
+      "type": "Item",
+      "system": "pf2e"
+    }
+  ]
+}
