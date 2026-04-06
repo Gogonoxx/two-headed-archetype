@@ -1,0 +1,64 @@
+{
+  "_id": "a1b2c3d4e5f6000a",
+  "name": "Siamese Onslaught",
+  "type": "feat",
+  "img": "icons/creatures/abilities/fang-bite-attack-red.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "level": {
+      "value": 20
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "flourish"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        },
+        {
+          "value": "expert in unarmed attacks OR a bite/jaws attack"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication, expert in unarmed attacks OR a bite/jaws attack</p>\n<hr />\n<p>Both your heads attack. Make a jaws Strike (1d8 piercing damage, agile, finesse, unarmed) with your second head, then make a Strike with a weapon or unarmed attack using your primary head. The jaws Strike is at your current multiple attack penalty, and the primary Strike applies its normal MAP after.</p>\n<p>If your primary head's Strike hits, your second head's jaws gain your weapon specialization damage (if any).</p>"
+    },
+    "rules": [
+      {
+        "key": "Strike",
+        "category": "unarmed",
+        "damage": {
+          "base": {
+            "damageType": "piercing",
+            "dice": 1,
+            "die": "d8"
+          }
+        },
+        "group": "brawling",
+        "label": "Jaws (Second Head)",
+        "range": null,
+        "traits": [
+          "agile",
+          "finesse",
+          "unarmed"
+        ]
+      }
+    ]
+  }
+}

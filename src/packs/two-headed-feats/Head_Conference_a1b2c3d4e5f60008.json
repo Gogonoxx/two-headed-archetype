@@ -1,0 +1,48 @@
+{
+  "_id": "a1b2c3d4e5f60008",
+  "name": "Head Conference",
+  "type": "feat",
+  "img": "icons/skills/social/diplomacy-peace-alliance.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "level": {
+      "value": 20
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "concentrate"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        },
+        {
+          "value": "master in at least one skill"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT10M"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication, master in at least one skill</p>\n<p><strong>Frequency</strong> once per 10 minutes</p>\n<hr />\n<p>Your heads confer rapidly. Attempt a @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge] check; you are treated as <strong>trained</strong> in the relevant skill even if untrained, and you can substitute your Wisdom or Charisma modifier for the check's default ability modifier if higher.</p>\n<p>On a <strong>critical failure</strong>, your heads argue loudly — you become @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] until the start of your next turn.</p>"
+    },
+    "rules": []
+  }
+}

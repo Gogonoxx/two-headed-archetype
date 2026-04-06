@@ -1,0 +1,41 @@
+{
+  "_id": "a1b2c3d4e5f60003",
+  "name": "Watchful Stride",
+  "type": "feat",
+  "img": "icons/skills/movement/feet-winged-sandals-tan.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "level": {
+      "value": 16
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "move"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication</p>\n<hr />\n<p>You @UUID[Compendium.pf2e.actionspf2e.Item.Stride], and during this movement your second head @UUID[Compendium.pf2e.actionspf2e.Item.Seek]{Seeks}. If you enter an area where Seek could reveal a hidden creature, hazard, or secret door, you automatically attempt a Perception check to notice it.</p>"
+    },
+    "rules": []
+  }
+}

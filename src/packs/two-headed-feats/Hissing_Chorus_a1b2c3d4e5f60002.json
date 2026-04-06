@@ -1,0 +1,49 @@
+{
+  "_id": "a1b2c3d4e5f60002",
+  "name": "Hissing Chorus",
+  "type": "feat",
+  "img": "icons/magic/sonic/scream-mouth-blue.webp",
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "level": {
+      "value": 16
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "auditory",
+        "concentrate",
+        "emotion",
+        "fear",
+        "mental"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT10M"
+    },
+    "description": {
+      "value": "<p><strong>Trigger</strong> You Cast a Spell with a verbal component.</p>\n<p><strong>Frequency</strong> once per 10 minutes</p>\n<hr />\n<p>Your second head snarls threats and mockeries while the first chants the spell's words. Attempt an Intimidation check to @UUID[Compendium.pf2e.actionspf2e.Item.Demoralize] one creature within 30 feet who can hear you. This doesn't take an action from the spell, and the creature doesn't take the usual −4 penalty for not sharing a language (your second head finds a way).</p>"
+    },
+    "rules": []
+  }
+}

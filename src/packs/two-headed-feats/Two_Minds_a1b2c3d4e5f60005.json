@@ -1,0 +1,51 @@
+{
+  "_id": "a1b2c3d4e5f60005",
+  "name": "Two Minds",
+  "type": "feat",
+  "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "level": {
+      "value": 18
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication</p>\n<hr />\n<p>Your minds are permanently separate. You gain a +1 circumstance bonus to Will saves against effects with the <strong>mental</strong> trait that target a single creature.</p>\n<p>Additionally, once per day when you would fail (but not critically fail) a Will save against a mental effect that would control your actions (such as <em>dominate</em> or <em>confusion</em>), you can use a reaction to have your heads argue — attempt the save again and use the better result.</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "will",
+        "type": "circumstance",
+        "value": 1,
+        "label": "Two Minds (vs. mental)",
+        "predicate": [
+          "item:trait:mental"
+        ]
+      }
+    ]
+  }
+}

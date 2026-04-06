@@ -1,0 +1,62 @@
+{
+  "_id": "a1b2c3d4e5f60009",
+  "name": "Indomitable Pair",
+  "type": "feat",
+  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "level": {
+      "value": 20
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        },
+        {
+          "value": "Two Minds"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication, Two Minds</p>\n<hr />\n<p>Your two heads will never betray each other. You become immune to the @UUID[Compendium.pf2e.conditionitems.Item.Confused] condition.</p>\n<p>Additionally, when you succeed at a Will save against a mental effect that would control your actions, you critically succeed instead.</p>"
+    },
+    "rules": [
+      {
+        "key": "IWR",
+        "mode": "add",
+        "type": "immunity",
+        "definition": [
+          "confused"
+        ]
+      },
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": "will",
+        "adjustment": {
+          "success": "one-degree-better"
+        },
+        "predicate": [
+          "item:trait:mental"
+        ]
+      }
+    ]
+  }
+}

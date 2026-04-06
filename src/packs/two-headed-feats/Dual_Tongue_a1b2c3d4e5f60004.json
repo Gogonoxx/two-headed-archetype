@@ -1,0 +1,40 @@
+{
+  "_id": "a1b2c3d4e5f60004",
+  "name": "Dual Tongue",
+  "type": "feat",
+  "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "level": {
+      "value": 16
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication</p>\n<hr />\n<p>Your two heads each master their own languages. You learn two additional languages of your choice, and you can mentally translate between any two languages you know as a free action. When you use Diplomacy to @UUID[Compendium.pf2e.actionspf2e.Item.Gather Information], you can speak with two sources simultaneously; treat this as if you had spent double the time for the purpose of discovering information.</p>"
+    },
+    "rules": []
+  }
+}

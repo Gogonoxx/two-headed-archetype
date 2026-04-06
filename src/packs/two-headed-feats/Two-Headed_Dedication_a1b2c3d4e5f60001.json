@@ -1,0 +1,58 @@
+{
+  "_id": "a1b2c3d4e5f60001",
+  "name": "Two-Headed Dedication",
+  "type": "feat",
+  "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "level": {
+      "value": 14
+    },
+    "traits": {
+      "rarity": "rare",
+      "value": [
+        "archetype",
+        "dedication"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "A second head has grown from your body"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> A second head has grown from your body through mystical, magical, or monstrous transformation (GM discretion).</p>\n<hr />\n<p>A second head now sprouts from your shoulders. You gain the following benefits:</p>\n<p><strong>Eyes Behind You</strong> You are never @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] from being flanked.</p>\n<p><strong>Dual Awareness</strong> You gain a +1 circumstance bonus to Perception checks to @UUID[Compendium.pf2e.actionspf2e.Item.Seek].</p>\n<p><strong>Two Voices</strong> Your second head speaks independently. You can participate in two conversations simultaneously, and you can speak one sentence in a different language as a free action once per round.</p>\n<p><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Two-Headed archetype.</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "perception",
+        "type": "circumstance",
+        "value": 1,
+        "label": "Two-Headed Dedication (Dual Awareness)",
+        "predicate": [
+          "action:seek"
+        ]
+      },
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "self:two-headed",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "a1b2c3d4e5f60006",
+  "name": "Second Opinion",
+  "type": "feat",
+  "img": "icons/skills/social/wave-halt-stop.webp",
+  "system": {
+    "actionType": {
+      "value": "reaction"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "level": {
+      "value": 18
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "concentrate"
+      ]
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Two-Headed Dedication"
+        }
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Homebrew — Talis Campaign"
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT10M"
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong> Two-Headed Dedication</p>\n<p><strong>Trigger</strong> An ally within 30 feet whom you can see rolls a Recall Knowledge, Perception, Deception, Diplomacy, or Intimidation check.</p>\n<p><strong>Frequency</strong> once per 10 minutes</p>\n<hr />\n<p>Your second head calls out a quick insight or objection. The triggering ally gains a +2 circumstance bonus to that check.</p>"
+    },
+    "rules": []
+  }
+}

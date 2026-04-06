@@ -31,8 +31,8 @@ const feats = [
         value: `<p><strong>Prerequisites</strong> A second head has grown from your body through mystical, magical, or monstrous transformation (GM discretion).</p>
 <hr />
 <p>A second head now sprouts from your shoulders. You gain the following benefits:</p>
-<p><strong>Eyes Behind You</strong> You are never @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] from being flanked.</p>
-<p><strong>Dual Awareness</strong> You gain a +1 circumstance bonus to Perception checks to @UUID[Compendium.pf2e.actionspf2e.Item.Seek].</p>
+<p><strong>Eyes Behind You</strong> You are never off-guard from being flanked.</p>
+<p><strong>Dual Awareness</strong> You gain a +1 circumstance bonus to Perception checks to Seek.</p>
 <p><strong>Two Voices</strong> Your second head speaks independently. You can participate in two conversations simultaneously, and you can speak one sentence in a different language as a free action once per round.</p>
 <p><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Two-Headed archetype.</p>`
       },
@@ -86,7 +86,7 @@ const feats = [
         value: `<p><strong>Trigger</strong> You Cast a Spell with a verbal component.</p>
 <p><strong>Frequency</strong> once per 10 minutes</p>
 <hr />
-<p>Your second head snarls threats and mockeries while the first chants the spell's words. Attempt an Intimidation check to @UUID[Compendium.pf2e.actionspf2e.Item.Demoralize] one creature within 30 feet who can hear you. This doesn't take an action from the spell, and the creature doesn't take the usual −4 penalty for not sharing a language (your second head finds a way).</p>`
+<p>Your second head snarls threats and mockeries while the first chants the spell's words. Attempt an Intimidation check to Demoralize one creature within 30 feet who can hear you. This doesn't take an action from the spell, and the creature doesn't take the usual −4 penalty for not sharing a language (your second head finds a way).</p>`
       },
       level: { value: 16 },
       prerequisites: { value: [{ value: "Two-Headed Dedication" }] },
@@ -111,7 +111,7 @@ const feats = [
       description: {
         value: `<p><strong>Prerequisites</strong> Two-Headed Dedication</p>
 <hr />
-<p>You @UUID[Compendium.pf2e.actionspf2e.Item.Stride], and during this movement your second head @UUID[Compendium.pf2e.actionspf2e.Item.Seek]{Seeks}. If you enter an area where Seek could reveal a hidden creature, hazard, or secret door, you automatically attempt a Perception check to notice it.</p>`
+<p>You Stride, and during this movement your second head Seeks. If you enter an area where Seek could reveal a hidden creature, hazard, or secret door, you automatically attempt a Perception check to notice it.</p>`
       },
       level: { value: 16 },
       prerequisites: { value: [{ value: "Two-Headed Dedication" }] },
@@ -135,7 +135,7 @@ const feats = [
       description: {
         value: `<p><strong>Prerequisites</strong> Two-Headed Dedication</p>
 <hr />
-<p>Your two heads each master their own languages. You learn two additional languages of your choice, and you can mentally translate between any two languages you know as a free action. When you use Diplomacy to @UUID[Compendium.pf2e.actionspf2e.Item.Gather Information], you can speak with two sources simultaneously; treat this as if you had spent double the time for the purpose of discovering information.</p>`
+<p>Your two heads each master their own languages. You learn two additional languages of your choice, and you can mentally translate between any two languages you know as a free action. When you use Diplomacy to Gather Information, you can speak with two sources simultaneously; treat this as if you had spent double the time for the purpose of discovering information.</p>`
       },
       level: { value: 16 },
       prerequisites: { value: [{ value: "Two-Headed Dedication" }] },
@@ -162,7 +162,7 @@ const feats = [
         value: `<p><strong>Prerequisites</strong> Two-Headed Dedication</p>
 <hr />
 <p>Your minds are permanently separate. You gain a +1 circumstance bonus to Will saves against effects with the <strong>mental</strong> trait that target a single creature.</p>
-<p>Additionally, once per day when you would fail (but not critically fail) a Will save against a mental effect that would control your actions (such as <em>@UUID[Compendium.pf2e.spells-srd.Item.Dominate]</em> or <em>@UUID[Compendium.pf2e.conditionitems.Item.Confused]{confusion}</em>), you can use a @UUID[Compendium.pf2e.actionspf2e.Item.React]{reaction} to have your heads argue — attempt the save again and use the better result.</p>`
+<p>Additionally, once per day when you would fail (but not critically fail) a Will save against a mental effect that would control your actions (such as <em>dominate</em> or <em>confusion</em>), you can use a reaction to have your heads argue — attempt the save again and use the better result.</p>`
       },
       level: { value: 18 },
       prerequisites: { value: [{ value: "Two-Headed Dedication" }] },
@@ -222,7 +222,7 @@ const feats = [
       category: "class",
       description: {
         value: `<p><strong>Prerequisites</strong> Two-Headed Dedication</p>
-<p><strong>Trigger</strong> A creature you can see attempts to make you @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] through a non-flanking means (Feint, invisibility, concealment, etc.).</p>
+<p><strong>Trigger</strong> A creature you can see attempts to make you off-guard through a non-flanking means (Feint, invisibility, concealment, etc.).</p>
 <p><strong>Frequency</strong> once per round</p>
 <hr />
 <p>Your second head spots the deception. You are not made off-guard by the triggering effect. You can still become off-guard from other sources in the same round.</p>`
@@ -253,8 +253,8 @@ const feats = [
         value: `<p><strong>Prerequisites</strong> Two-Headed Dedication, master in at least one skill</p>
 <p><strong>Frequency</strong> once per 10 minutes</p>
 <hr />
-<p>Your heads confer rapidly. Attempt a @UUID[Compendium.pf2e.actionspf2e.Item.Recall Knowledge] check; you are treated as <strong>trained</strong> in the relevant skill even if untrained, and you can substitute your Wisdom or Charisma modifier for the check's default ability modifier if higher.</p>
-<p>On a <strong>critical failure</strong>, your heads argue loudly — you become @UUID[Compendium.pf2e.conditionitems.Item.Off-Guard] until the start of your next turn.</p>`
+<p>Your heads confer rapidly. Attempt a Recall Knowledge check; you are treated as <strong>trained</strong> in the relevant skill even if untrained, and you can substitute your Wisdom or Charisma modifier for the check's default ability modifier if higher.</p>
+<p>On a <strong>critical failure</strong>, your heads argue loudly — you become off-guard until the start of your next turn.</p>`
       },
       level: { value: 20 },
       prerequisites: { value: [
@@ -282,7 +282,7 @@ const feats = [
       description: {
         value: `<p><strong>Prerequisites</strong> Two-Headed Dedication, Two Minds</p>
 <hr />
-<p>Your two heads will never betray each other. You become immune to the @UUID[Compendium.pf2e.conditionitems.Item.Confused] condition.</p>
+<p>Your two heads will never betray each other. You become immune to the confused condition.</p>
 <p>Additionally, when you succeed at a Will save against a mental effect that would control your actions, you critically succeed instead.</p>`
       },
       level: { value: 20 },
