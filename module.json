@@ -3,6 +3,8 @@
   "title": "Two-Headed Archetype (Homebrew)",
   "description": "Homebrew archetype for the Talis/Orfnir campaign. A second head has grown from your body — gain unique feats from Level 14 onward.",
   "version": "1.0.0",
+  "manifest": "https://github.com/Gogonoxx/two-headed-archetype/releases/latest/download/module.json",
+  "download": "https://github.com/Gogonoxx/two-headed-archetype/releases/latest/download/two-headed-archetype.zip",
   "authors": [
     {
       "name": "Gogonoxx"
